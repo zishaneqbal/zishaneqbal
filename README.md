@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hey%20I'm%20Zishan!&fontSize=40&fontAlign=center&fontColor=ffffff" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hey%2C%20I'm%20Zishan!&fontSize=40&fontAlign=center&fontColor=ffffff" width="100%" alt="Header" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/B.Tech%20CSE-Jamia%20Hamdard-00E676?style=for-the-badge" />
@@ -89,7 +89,7 @@ I'm **Mohammad Zishan Eqbal**, a B.Tech Computer Science Engineering student at 
 ## 📬 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohammad-zishan-eqbal-3243801a1"><img src="https://img.icons8.com/?size=100&id=vWcULbkKy3DN&format=png&color=000000" width="32" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mohammadzishaneqbal"><img src="https://img.icons8.com/?size=100&id=vWcULbkKy3DN&format=png&color=000000" width="32" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/zishan._.eqbal"><img src="https://img.icons8.com/?size=100&id=ZRiAFreol5mE&format=png&color=000000" width="32" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://x.com/zishan_eqbal"><img src="https://img.icons8.com/?size=100&id=oaaSr6h7kwm6&format=png&color=000000" width="32" alt="X" /></a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:mzishaneqbal@gmail.com"><img src="https://img.icons8.com/color/48/000000/gmail-new.png" width="32" alt="Gmail" /></a>
