@@ -17,48 +17,6 @@ I'm **Mohammad Zishan Eqbal**, a B.Tech Computer Science Engineering student at 
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="33%" valign="top" align="center">
-      <h3>🖥️ Aura Studio</h3>
-      <a href="https://github.com/zishaneqbal/Aura_Studio"><img src="https://github.com/user-attachments/assets/f63bb1ec-8321-4092-99a0-091c6ac7ac13" alt="Aura Studio Preview" width="100%" /></a>
-      <p>
-        Modern Liquid Glass RGB & Ambilight Studio for Windows 10/11. Controls laptop and external RGB keyboards in one lightweight app.
-      </p>
-      <p>
-        <a href="https://github.com/zishaneqbal/Aura_Studio"><img src="https://img.shields.io/badge/GitHub-View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Aura Studio Repo" /></a>
-        <a href="https://github.com/zishaneqbal/Aura_Studio/releases/latest"><img src="https://img.shields.io/badge/Release-Download-00D2FF?style=for-the-badge&logo=windows&logoColor=071018" alt="Aura Studio Release" /></a>
-      </p>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <h3>🎲 Ludo Arena</h3>
-      <a href="https://ludo-arena-nu.vercel.app/"><img src="https://api.microlink.io/?url=https%3A%2F%2Fludo-arena-nu.vercel.app%2F&screenshot=true&meta=false&embed=screenshot.url&waitUntil=networkidle0" alt="Ludo Arena Live Preview" width="100%" /></a>
-      <p>
-        Semi-3D (2.5D) multiplayer Ludo web game for 2-8 players with dynamic polygon boards, smart AI, online rooms, and WebRTC voice chat.
-      </p>
-      <p>
-        <a href="https://ludo-arena-nu.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Play%20Now-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Ludo Arena Live" /></a>
-        <a href="https://github.com/zishaneqbal/Ludo-Arena"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ludo Arena Repo" /></a>
-      </p>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <h3>♛ Chroma Chess</h3>
-      <a href="https://chroma-chess.vercel.app/"><img src="https://api.microlink.io/?url=https%3A%2F%2Fchroma-chess.vercel.app%2F&screenshot=true&meta=false&embed=screenshot.url&waitUntil=networkidle0" alt="Chroma Chess Live Preview" width="100%" /></a>
-      <p>
-        Liquid Glass Chess web app with 3-level AI, offline pass-and-play, real-time online multiplayer, and live WebRTC voice chat.
-      </p>
-      <p>
-        <a href="https://chroma-chess.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Play%20Now-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Chroma Chess Live" /></a>
-        <a href="https://github.com/zishaneqbal/chroma-chess"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Chroma Chess Repo" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 🛠️ Tech Stack
 
 <p align="center">
